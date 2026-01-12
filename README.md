@@ -1,16 +1,16 @@
-# WhatsApp Automator
+# 🤖 WhatsApp Automator 🤖
 
 This Python script automates sending WhatsApp messages to a list of numbers. It uses Selenium to control a web browser, allowing you to send the same message to multiple contacts without manual intervention.
 
-## Features
+## ✨ Features
 
-- **Bulk Messaging**: Send messages to multiple numbers from a list.
-- **Easy to Use**: Simply populate your numbers and message in text files.
-- **Interactive Login**: Scans a QR code for WhatsApp Web authentication.
-- **Responsible Delay**: Includes a random delay between messages to reduce the risk of being flagged as a bot.
-- **Error Handling**: Detects invalid numbers and provides feedback on the sending process.
+-   **📲 Bulk Messaging**: Send messages to multiple numbers from a list.
+-   **✍️ Easy to Use**: Simply populate your numbers and message in text files.
+-   **💻 Interactive Login**: Scans a QR code for WhatsApp Web authentication.
+-   **⏳ Responsible Delay**: Includes a random delay between messages to reduce the risk of being flagged as a bot.
+-   **⚠️ Error Handling**: Detects invalid numbers and provides feedback on the sending process.
 
-## Installation
+## 🚀 Installation
 
 1.  **Clone the repository:**
     ```bash
@@ -23,7 +23,7 @@ This Python script automates sending WhatsApp messages to a list of numbers. It 
     pip install -r requirements.txt
     ```
 
-## Usage
+## 🧑‍💻 Usage
 
 1.  **Add Numbers**:
     Open the `numbers.txt` file and add the phone numbers you want to send messages to. Each number should be on a new line, including the country code (e.g., `919876543210`).
@@ -43,16 +43,18 @@ This Python script automates sending WhatsApp messages to a list of numbers. It 
 5.  **Let the Automation Begin**:
     Once you've logged in, the script will start sending the message to the numbers in your list. Sit back and watch the magic happen!
 
-## Disclaimer
+## 📜 Disclaimer
 
 This tool is for educational purposes only. Automating WhatsApp messages is against their Terms of Service, and using this script can get your account banned. The author is not responsible for any consequences of using this tool. Please use it responsibly and at your own risk. It is highly recommended to use a test account for this purpose.
 
-## Author
+## 👨‍💻 Author
 
 This project was created by Abuhuraira Jamal.
 
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/oobhaimaroo_2003) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/abuhurairajamal) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/Abuhuraira0703) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:abuhuraira1514@gmail.com) 
+## 📊 GitHub Stats:
+![](https://github-readme-stats.vercel.app/api?username=abuhuraira-73&theme=radical&hide_border=false&include_all_commits=true&count_private=true)<br/>
+![](https://nirzak-streak-stats.vercel.app/?user=abuhuraira-73&theme=radical&hide_border=false)<br/>
+![](https://github-readme-stats.vercel.app/api/top-langs/?username=abuhuraira-73&theme=radical&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
 
-## 💰 You can help me by Donating
-[![PayPal](https://img.shields.io/badge/PayPal-00457C?style=for-the-badge&logo=paypal&logoColor=white)](https://paypal.me/abuhurairajamal)
+## 🌐 Socials:
+[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/oobhaimaroo_2003) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/abuhurairajamal) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/Abuhuraira0703) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:abuhuraira1514@gmail.com)
